@@ -120,8 +120,4 @@ Exposing raw Java stack traces leaks internal implementation details such as pac
 ### Part 5.5 - Why use filters for logging
 Filters are better for cross-cutting concerns like logging because they apply automatically to many endpoints in one place. This avoids repeating `Logger.info()` in every resource method, keeps business logic cleaner, and makes the logging behavior easier to maintain and update consistently.
 
-## Notes for Submission
-- Replace the placeholder admin email in `DiscoveryResource` with your own university email.
-- Record your own video demonstration in Postman.
-- Push the project to a **public GitHub repository**.
-- Keep the README on GitHub and use it as the report section.
+
